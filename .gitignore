@@ -1,0 +1,9 @@
+config.yaml
+.env
+__pycache__/
+*.pyc
+.venv/
+data/raw/imagery/
+data/crosswalks.db
+*.db
+

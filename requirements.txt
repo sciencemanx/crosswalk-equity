@@ -1,0 +1,12 @@
+pystac-client
+planetary-computer
+rasterio
+rioxarray
+shapely
+geopandas
+anthropic
+pandas
+pillow
+numpy
+requests
+pyproj
